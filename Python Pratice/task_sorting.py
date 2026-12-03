@@ -16,7 +16,7 @@ class TaskQueue:
         current = self.head
         while current.next:
             current = current.next
-        current.next = new_node
+        current.next = new_node # type: ignore
 
     def get_tasks(self):
         tasks = []
