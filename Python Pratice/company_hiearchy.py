@@ -10,11 +10,11 @@ class Node:
 # Create company hierarchy
 root = Node("CEO")
 
-root.left = Node("Manager 1")
-root.right = Node("Manager 2")
+root.left = Node("Manager 1") # type: ignore
+root.right = Node("Manager 2") # type: ignore
 
-root.left.left = Node("Team Lead")
-root.left.right = Node("Senior Dev")
+root.left.left = Node("Team Lead") # type: ignore
+root.left.right = Node("Senior Dev") # type: ignore
 
 
 # Level-order traversal
