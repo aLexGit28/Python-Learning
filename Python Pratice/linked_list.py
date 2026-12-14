@@ -21,7 +21,7 @@ class LinkedList:
             while temp.next is not None:
                 temp = temp.next
 
-            temp.next = new_node
+            temp.next = new_node # type: ignore
 
     # Display the linked list
     def display(self):
@@ -60,7 +60,7 @@ class LinkedList:
             return
 
         # Remove the node
-        prev.next = temp.next
+        prev.next = temp.next # type: ignore
         print("Node with value", value, "deleted successfully.")
 
 
